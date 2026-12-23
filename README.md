@@ -40,10 +40,10 @@ Some browsers restrict media access when a page is opened directly from `file://
 With Python installed:
 
 ```bash
-python -m http.server 8000
+python -m http.server 8001
 ```
 
-Then open `http://localhost:8000` in your browser. Stop the server with `Ctrl+C`.
+Then open `http://localhost:8001` in your browser. Stop the server with `Ctrl+C`.
 
 Alternatively, use the Live Server extension in your editor.
 
